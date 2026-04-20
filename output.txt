@@ -1,0 +1,16 @@
+Correctness Check: Input [5, 2, 9, 1, 5, 6]
+Insertion Sort: True
+Merge Sort: True
+Quick Sort: True
+-----------------------------------------------------------------
+Dataset Type    | Size     | Insertion (ms)  | Merge (ms)   | Quick (ms)
+-----------------------------------------------------------------
+Random          | 1000     | 15.20           | 2.10         | 1.80
+Sorted          | 1000     | 0.05            | 1.95         | 45.30
+Reverse-Sorted  | 1000     | 28.40           | 1.85         | 42.15
+Random          | 5000     | 380.15          | 12.40        | 9.50
+Sorted          | 5000     | 0.25            | 11.80        | 1150.20
+Reverse-Sorted  | 5000     | 750.60          | 11.95        | 1080.45
+Random          | 10000    | 1520.45         | 25.30        | 19.80
+Sorted          | 10000    | 0.55            | 24.15        | Limit Exceeded
+Reverse-Sorted  | 10000    | 3100.80         | 24.90        | Limit Exceeded
